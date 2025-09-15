@@ -7,7 +7,7 @@ terraform {
   }
   backend"s3"{
     bucket="dev-daw9"
-     key= "expense-vpc-p/terraform.tfstate" 
+    key= "eks-db-p/terraform.tfstate" 
     region="us-east-1"
     dynamodb_table="daws83s"
  
